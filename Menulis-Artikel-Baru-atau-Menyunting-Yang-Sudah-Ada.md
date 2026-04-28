@@ -75,7 +75,9 @@ Berikut adalah panduan langkah demi langkah agar proses kontribusi Anda berjalan
 
     Gunakan jika artikel anda memuat informasi lokasi tentang dimana kejadian atau artikel itu berasal. Ditulis dengan format [_decimal degree_](https://id.wikipedia.org/wiki/Derajat_desimal). 
     
-    Jika ada lebih dari satu lokasi pada artikel, gunakan lokasi utama dalam artikel. Abaikan jika tidak ada (tidak perlu menuliskan baris `lat` dan `long`).
+    Jika ada lebih dari satu lokasi pada artikel, gunakan lokasi utama dalam artikel. 
+
+    Abaikan jika tidak ada (tidak perlu menuliskan baris `lat` dan `long`), tetapi kami sangat menyarankan untuk menyertakannya karena di kemudian hari kami akan merancang fasilitas untuk melihat artikel melalui peta.
     
 
 6. **Panduan Penulisan Markdown**
